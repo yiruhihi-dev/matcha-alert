@@ -3,17 +3,17 @@
  "items": {
   "11a1040c1": {
    "in": [],
-   "taiwan": true,
+   "taiwan": false,
    "alerted": []
   },
   "1191040c1": {
    "in": [],
-   "taiwan": true,
+   "taiwan": false,
    "alerted": []
   },
   "1171020c1": {
    "in": [],
-   "taiwan": true,
+   "taiwan": false,
    "alerted": []
   }
  },
