@@ -2,12 +2,17 @@
  "_v": 2,
  "items": {
   "11a1040c1": {
-   "in": [],
+   "in": [
+    "100g bag"
+   ],
    "taiwan": false,
    "alerted": []
   },
   "1191040c1": {
-   "in": [],
+   "in": [
+    "40g can",
+    "100g bag"
+   ],
    "taiwan": false,
    "alerted": []
   },
