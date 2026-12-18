@@ -6,20 +6,26 @@
     "40g can",
     "100g bag"
    ],
-   "taiwan": false,
-   "alerted": []
+   "taiwan": true,
+   "alerted": [
+    "40g can",
+    "100g bag"
+   ]
   },
   "1191040c1": {
    "in": [
     "40g can",
     "100g bag"
    ],
-   "taiwan": false,
-   "alerted": []
+   "taiwan": true,
+   "alerted": [
+    "40g can",
+    "100g bag"
+   ]
   },
   "1171020c1": {
    "in": [],
-   "taiwan": false,
+   "taiwan": true,
    "alerted": []
   }
  },
