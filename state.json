@@ -2,35 +2,28 @@
  "_v": 2,
  "items": {
   "11a1040c1": {
-   "in": [
-    "40g can",
-    "100g bag"
-   ],
-   "taiwan": false,
+   "in": [],
+   "taiwan": true,
    "alerted": []
   },
   "1191040c1": {
    "in": [],
-   "taiwan": false,
+   "taiwan": true,
    "alerted": []
   },
   "1171020c1": {
    "in": [],
-   "taiwan": false,
+   "taiwan": true,
    "alerted": []
   },
   "1155020c1": {
-   "in": [
-    "40g can"
-   ],
-   "taiwan": false,
+   "in": [],
+   "taiwan": true,
    "alerted": []
   },
   "1145020c1": {
-   "in": [
-    "20g can"
-   ],
-   "taiwan": false,
+   "in": [],
+   "taiwan": true,
    "alerted": []
   }
  },
